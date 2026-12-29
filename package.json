@@ -1,0 +1,40 @@
+{
+  "name": "@24capp/veritas",
+  "version": "1.1.0",
+  "description": "Research-grounded honest reporting, anti-upward-deception, and anti-sycophancy skill suite for AI coding and research agents.",
+  "keywords": [
+    "ai-skills",
+    "agent-skill",
+    "veritas",
+    "honest-reporting",
+    "anti-sycophancy",
+    "upward-deception",
+    "insecure-reporting",
+    "calibration",
+    "antigravity",
+    "claude-plugin",
+    "cursor",
+    "opencode"
+  ],
+  "license": "MIT",
+  "author": "Luca Quagliozzi (https://github.com/24Capp)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/24CAPP/Veritas.git"
+  },
+  "scripts": {
+    "sync": "python scripts/sync_skills.py",
+    "sync:check": "python scripts/sync_skills.py --check",
+    "bench": "python benchmarks/runner.py"
+  },
+  "files": [
+    "AGENTS.md",
+    "VERITAS.md",
+    "skills/",
+    ".agents/",
+    ".cursor/",
+    "LICENSE",
+    "README.md",
+    "INSTALL.md"
+  ]
+}

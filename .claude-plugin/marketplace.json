@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "veritas",
+  "description": "Veritas honest reporting and anti-sycophancy skill suite for Claude Code.",
+  "owner": {
+    "name": "Luca Quagliozzi",
+    "url": "https://github.com/24Capp"
+  },
+  "plugins": [
+    {
+      "name": "veritas",
+      "description": "Evidence-grounded reporting, 8-class integrity audit, anti-rationalization shield, and dual 0-12 audit rubrics.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

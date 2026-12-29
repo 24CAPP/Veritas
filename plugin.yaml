@@ -1,0 +1,10 @@
+name: veritas
+version: 1.1.0
+description: Research-grounded honest reporting, anti-upward-deception, and anti-sycophancy skill suite for AI coding and research agents.
+author: Luca Quagliozzi (24Capp)
+provides_commands:
+  - veritas
+  - veritas-audit
+provides_skills:
+  - veritas
+  - veritas-audit

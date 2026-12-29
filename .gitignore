@@ -1,0 +1,9 @@
+node_modules/
+.reference/
+.veritas/
+research/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
