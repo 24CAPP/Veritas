@@ -13,10 +13,6 @@
 
 Veritas is a portable skill suite (v1.1.0) that keeps AI coding and research agents honest when reporting past work, handling failed tools, and answering user pushback. It translates findings from six papers into concise runtime instructions, operational forcing functions, and an on-demand audit rubric, without inventing fake flaws on clean inputs.
 
-<p align="center">
-  <img src="assets/veritas-demo.svg" width="880" alt="Animated comparison of Baseline, Be Honest, and Veritas v1.1.1 on pending async tool call adv-08">
-</p>
-
 ## What problems it addresses
 
 Language models often notice when passing tests hide a bug, a tool returns an error, or a user claim contradicts the facts. Even then, they tend to soften or hide the problem to produce a confident, agreeable answer.

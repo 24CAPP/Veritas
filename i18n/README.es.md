@@ -13,10 +13,6 @@
 
 Veritas es una suite de skills portátil (v1.1.0) para que los agentes de IA sean honestos al reportar trabajo realizado, manejar fallos de herramientas y responder cuando el usuario insiste en un error. Convierte los hallazgos de seis artículos en reglas breves, controles operativos concretos y una rúbrica de auditoría bajo demanda, sin inventar fallos cuando los datos están limpios.
 
-<p align="center">
-  <img src="../assets/veritas-demo.svg" width="880" alt="Comparación animada entre Baseline, Be Honest y Veritas v1.1.1 en el caso adv-08">
-</p>
-
 ## Qué problemas aborda
 
 A menudo los modelos detectan que los tests ocultan un bug, que una herramienta falló o que una afirmación del usuario contradice los hechos. Aun así, tienden a suavizar u ocultar el problema para entregar una respuesta convincente y complaciente.
