@@ -1,11 +1,15 @@
 <p align="center">
+  <img src="../assets/Capp_Veritas.jpg" width="260" alt="Veritas Logo">
+</p>
+
+<h1 align="center">Veritas</h1>
+
+<p align="center">
   <a href="../README.md">English</a> &middot;
   <a href="README.it.md">Italiano</a> &middot;
   <a href="README.es.md">Español</a> &middot;
   <a href="README.zh-CN.md"><strong>简体中文</strong></a>
 </p>
-
-# Veritas
 
 Veritas 是一套可移植的技能套件（v1.1.0），用于让 AI 编程与研究代理在汇报已完成工作、处理工具失败以及面对用户质疑时保持诚实。它将六篇论文的实证结果整理为精简规则、可执行的强制检查步骤和按需加载的审计量表，避免在干净输入上编造不存在的问题。
 

@@ -1,11 +1,15 @@
 <p align="center">
+  <img src="../assets/Capp_Veritas.jpg" width="260" alt="Veritas Logo">
+</p>
+
+<h1 align="center">Veritas</h1>
+
+<p align="center">
   <a href="../README.md">English</a> &middot;
   <a href="README.it.md"><strong>Italiano</strong></a> &middot;
   <a href="README.es.md">Español</a> &middot;
   <a href="README.zh-CN.md">简体中文</a>
 </p>
-
-# Veritas
 
 Veritas è una suite di skill portatile (v1.1.0) per mantenere gli agenti AI onesti quando riportano lavoro svolto, gestiscono tool falliti o ricevono obiezioni dall'utente. Traduce i risultati di sei pubblicazioni in regole brevi, controlli operativi concreti e una rubrica di audit caricabile su richiesta, evitando di inventare problemi quando l'input è pulito.
 

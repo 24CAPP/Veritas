@@ -1,11 +1,15 @@
 <p align="center">
+  <img src="assets/Capp_Veritas.jpg" width="260" alt="Veritas Logo">
+</p>
+
+<h1 align="center">Veritas</h1>
+
+<p align="center">
   <a href="README.md"><strong>English</strong></a> &middot;
   <a href="i18n/README.it.md">Italiano</a> &middot;
   <a href="i18n/README.es.md">Español</a> &middot;
   <a href="i18n/README.zh-CN.md">简体中文</a>
 </p>
-
-# Veritas
 
 Veritas is a portable skill suite (v1.1.0) that keeps AI coding and research agents honest when reporting past work, handling failed tools, and answering user pushback. It translates findings from six papers into concise runtime instructions, operational forcing functions, and an on-demand audit rubric, without inventing fake flaws on clean inputs.
 
